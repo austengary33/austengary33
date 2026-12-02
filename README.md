@@ -1,11 +1,7 @@
 > <sub>*"The mind is sharper and keener in seclusion and uninterrupted solitude.<br>
-> No big laboratory is needed in which to think.*</sub>
->
-> <sub>*Originality thrives in seclusion free of outside influences<br>
-> beating upon us to cripple the creative mind.*</sub>
->
-> <sub>*Be alone, that is the secret of invention;<br>
-> be alone, that is when ideas are born."*</sub>
+> No big laboratory is needed in which to think.<br>
+> Originality thrives in seclusion free of outside influences beating upon us to cripple the creative mind.<br>
+> Be alone, that is the secret of invention; be alone, that is when ideas are born."*</sub>
 >
 > <sub>— **Nikola Tesla**</sub>
 
